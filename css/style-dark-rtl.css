@@ -1811,7 +1811,7 @@ p {
 }
 
 .bg-overlay {
-  background-color: rgba(60, 72, 88, 0.7);
+  background-color: rgba(42, 55, 71, 0.7);
   position: absolute;
   top: 0;
   right: 0;
@@ -1822,7 +1822,7 @@ p {
 }
 
 .bg-overlay-white {
-  background-color: rgba(255, 255, 255, 0.5);
+  background-color: rgba(150, 150, 150, 0.5);
 }
 
 .title-heading {

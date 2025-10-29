@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="utf-8" />
+        <title>HAVILAH HANSEL TECH VENTURES</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Havilah Hansel Tech Ventures" />
+        <meta name="keywords" content="Havilah Hansel Tech Ventures" />
+        <meta name="author" content="https://hanseltechventures.com/index.html" />
+        <meta name="email" content="info@hanseltechventures.com" />
+        <meta name="website" content="https://hanseltechventures.com/index.html" />
+        <meta name="Version" content="v3.2.0" />
+        <!-- favicon -->
+        <link rel="shortcut icon" href="images/.ico">
+        <!-- Bootstrap -->
+        <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+        
+        <!-- tobii css -->
+        
+        <link href="css/tobii.min.css" rel="stylesheet" type="text/css" />
+        <!-- Icons -->
+        <link href="css/materialdesignicons.min.css" rel="stylesheet" type="text/css" />
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css">
+        <!-- Slider -->               
+        <link rel="stylesheet" href="css/tiny-slider.css"/> 
+        <!-- menu -->               
+        <link href="scss/_menu.scss"/ rel="stylesheet"> 
+        <link href="scss/bootstrap-custom.scss"/ rel="stylesheet">
+        <!-- Main Css -->
+        <link href="css/style.css" rel="stylesheet" type="text/css" id="theme-opt" />
+        <link href="css/colors/default.css" rel="stylesheet" id="color-opt">
+
+    </head>
+
+    <body>
+        <!-- Loader -->
+        <!-- <div id="preloader">
+            <div id="status">
+                <div class="spinner">
+                    <div class="double-bounce1"></div>
+                    <div class="double-bounce2"></div>
+                </div>
+            </div>
+        </div> -->
+        <!-- Loader -->
+
+        <!-- Navbar STart -->
+        <header id="topnav" class="defaultscroll sticky">
+            <div class="container">
+                <!-- Logo container-->
+                <a class="logo" href="index.html">
+                    <span class="logo-light-mode">
+                        <img src="images/logo2.png" class="l-dark" height="38" alt="">
+                        <img src="images/logo1.png" class="l-light" height="38" alt="">
+                    </span>
+                    <img src="images/logo1.png" height="24" class="logo-dark-mode" alt="">
+                </a>
+               
+                <!-- End Logo container-->
+                <div class="menu-extras">
+                    <div class="menu-item">
+                        <!-- Mobile menu toggle-->
+                        <a class="navbar-toggle" id="isToggle" onclick="toggleMenu()">
+                            <div class="lines">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </a>
+                        <!-- End mobile menu toggle-->
+                    </div>
+                </div>
+        
+                <div id="navigation">
+                    <!-- Navigation Menu-->   
+                    <ul class="navigation-menu nav-light">
+                        <li><a href="aboutus.html" class="sub-menu-item">About us</a></li>
+                        
+        
+                        <li class="has-submenu parent-parent-menu-item">
+                            <a href="javascript:void(0)">Industries</a><span class="menu-arrow"></span>
+                            <ul class="submenu">
+                                <li class="has-submenu parent-menu-item"><a href="software.html"> Software Development </a><span ></span>
+                                   
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Web Development </a><span ></span>
+                                    
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="Medical_billing.html"> Medical Insurance</a><span ></span>
+                                   
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="Medical_billing.html"> Revenue Cycle Management(RCM) </a><span ></span>
+                                   
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Medicare </a><span ></span>
+                                    
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Real Estate</a><span ></span>
+                                    
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Civil Contructions</a><span ></span>
+                                    
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)">E-commerce</a><span ></span>
+                                    
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Healthcare </a><span ></span>
+                                    
+                               
+                                
+                            </ul>
+                        </li>
+
+                        <li class="has-submenu parent-parent-menu-item">
+                            <a href="javascript:void(0)">Services</a><span class="menu-arrow"></span>
+                            <ul class="submenu">
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Revenue CycleManagement </a><span class="submenu-arrow"></span>
+                                    <ul class="submenu">
+                                        <li><a href="Patient Registration..html" class="sub-menu-item"> Patient Appointment Scheduling</a></li>
+                                        <li><a href="Eligibility.html" class="sub-menu-item"> Insurance Verification </a></li>
+                                        <li><a href="coding.html" class="sub-menu-item">Medical Coding</a></li>
+                                        <li><a href="Medical_billing.html" class="sub-menu-item">Medical Billing </a></li>
+                                        <li><a href="#" class="sub-menu-item">  Medical Billing Charge Entry</a></li>
+                                        <li><a href="#" class="sub-menu-item">Medical Records Indexing</a></li>
+                                        <li><a href="posting.html" class="sub-menu-item">Payment Posting</a></li>
+                                        <li><a href="Claim.html" class="sub-menu-item">Medical Claims Processing</a></li>
+                                        <li><a href="denial.html" class="sub-menu-item"> Denial Management</a></li>
+                                        <li><a href="#" class="sub-menu-item"> Medical Credentialing</a></li>
+                                       
+                                    </ul> 
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> MedicalCare </a><span ></span>
+                                
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Back Office Service</a><span ></span>
+                                   
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> IT Outsourcing services </a><span ></span>
+                                   
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Insurance Claims Services </a><span "></span>
+                                    
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> E-Commerce Support</a><span ></span>
+                                    
+                                </li>
+                                <li class="has-submenu parent-menu-item"><a href="javascript:void(0)">Call Centre</a><span ></span>
+                                    
+                                </li>
+                                
+                            </ul>
+                           
+                            <li><a href="index.html" class="sub-menu-item">Clients</a></li>
+                            <li><a href="index.html" class="sub-menu-item">Quality&Compliance</a></li>
+                                <li><a href="index.html" class="sub-menu-item">Contact Us</a></li>
+                        </li>
+                        
+                    </ul><!--end navigation menu-->
+                   
+                </div><!--end navigation-->
+            </div><!--end container-->
+        </header><!--end header-->
+        <!-- Navbar End -->
+
+        <!-- Hero Start -->
+        <section class="bg-half-170 d-table w-100 it-home" style="background: url('images/it/bg1.jpg') center center;">
+            <div class="bg-overlay"></div>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 col-md-6 col-12">
+                        <div class="title-heading">
+                            <h6 class="text-white-50">Better Revenue. Smarter Operations. Happier Patients.</h6>
+                            <h1 class="fw-bold text-white title-dark mt-2 mb-3">Outsourcing Revenue  <br> Cycle Management Services.</h1>
+                            <p class="para-desc text-white-50">Are you experiencing challenges with medical billing reimbursements for treatments provided? Do you need assistance navigating coding, billing, and compliance issues to ensure proper reimbursement? Outsourcing revenue cycle management services to us will assist you in overcoming challenges like these.</p>
+                            <div class="mt-4 pt-2">
+                                <a href="javascript:void(0)" class="btn btn-primary m-1"><i class="uil uil-phone"></i> Get in touch</a>
+                                
+                            </div>
+                        </div>
+                    </div><!--end col-->
+
+                    <div class="col-lg-5 col-md-6 mt-4 pt-2 mt-sm-0 pt-sm-0">
+                        <div class="card shadow rounded border-0 ms-lg-5">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">Request a Quote</h5>
+                                <h6>We here to help you 24/7 with experts</h6>
+
+                                <form class="login-form">
+                                    <div class="row">
+                                        <div class="col-md-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">First name <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="user" class="fea icon-sm icons"></i>
+                                                    <input type="text" class="form-control ps-5" placeholder="First Name" name="s" required="">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Your Email <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="mail" class="fea icon-sm icons"></i>
+                                                    <input type="email" class="form-control ps-5" placeholder="Email" name="email" required="">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="col-md-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Phone no. <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="phone" class="fea icon-sm icons"></i>
+                                                    <input type="number" name="number" class="form-control ps-5" placeholder="Phone no." required="">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-12">
+                                            <div class="form-check mb-3">
+                                                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                                                <label class="form-check-label" for="flexCheckDefault">
+                                                    I Accept <a href="#" class="text-primary">Terms And Condition</a>
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-12">
+                                            <div class="d-grid">
+                                                <button class="btn btn-primary">Register</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                </div><!--end row-->
+            </div> <!--end container-->
+        </section><!--end section-->
+        <!-- End Hero -->
+
+        <!-- Start Features -->
+        <section class="py-4 bg-light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="d-flex features pt-4 pb-4">
+                            <div class="icon text-center rounded-circle text-primary me-3 h5 mb-0">
+                                <i class="uil uil-analytics text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title">Trust</h4>
+                                <p class="text-muted para mb-0">Be responsible and accountable for all our actions..</p>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="d-flex features pt-4 pb-4">
+                            <div class="icon text-center rounded-circle text-primary me-3 h5 mb-0">
+                                <i class="uil uil-airplay text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title">Committed</h4>
+                                <p class="text-muted para mb-0">Walk the talk and go the extra mile for your sake.</p>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="d-flex features pt-4 pb-4">
+                            <div class="icon text-center rounded-circle text-primary me-3 h5 mb-0">
+                                <i class="uil uil-clapper-board text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title">Transparent                                </h4>
+                                <p class="text-muted para mb-0">Strengthen relationships by being open and honest.</p>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="d-flex features pt-4 pb-4">
+                            <div class="icon text-center rounded-circle text-primary me-3 h5 mb-0">
+                                <i class="uil uil-users-alt text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title">Quality</h4>
+                                <p class="text-muted para mb-0">Stand apart by being consistent with quality levels.                                </p>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                </div><!--end row-->
+            </div><!--end container-->
+        </section><!--end section-->
+        <!-- End Features -->
+        <div class="container mt-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-2 col-md-2 col-6 text-center pt-4">
+                    <img src="images/client/a1.webp" class="avatar avatar-ex-sm" alt="">
+                </div><!--end col-->
+
+                <div class="col-lg-2 col-md-2 col-6 text-center pt-4">
+                    <img src="images/client/a2.webp" class="avatar avatar-ex-sm" alt="">
+                </div><!--end col-->
+                
+                <div class="col-lg-2 col-md-2 col-6 text-center pt-4">
+                    <img src="images/client/a3.webp" class="avatar avatar-ex-sm" alt="">
+                </div><!--end col-->
+                
+                <div class="col-lg-2 col-md-2 col-6 text-center pt-4">
+                    <img src="images/client/a4.webp" class="avatar avatar-ex-sm" alt="">
+                </div><!--end col-->
+                
+                <div class="col-lg-2 col-md-2 col-6 text-center pt-4">
+                    <img src="images/client/a5.webp" class="avatar avatar-ex-sm" alt="">
+                </div><!--end col-->
+                
+                <div class="col-lg-2 col-md-2 col-6 text-center pt-4">
+                    <img src="images/client/a1.webp" class="avatar avatar-ex-sm" alt="">
+                </div><!--end col-->
+            </div><!--end row-->
+        </div><!--end container-->
+        <!-- Start -->
+        <section class="section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 col-6 mt-4 mt-lg-0 pt-2 pt-lg-0">
+                                <div class="card work-container work-modern overflow-hidden rounded border-0 shadow-md">
+                                    <div class="card-body p-0">
+                                        <img src="images/it/m22.jpg" class="img-fluid" alt="work-image">
+                                        <div class="overlay-work bg-dark"></div>
+                                        <div class="content">
+                                            <a href="javascript:void(0)" class="title text-white d-block fw-bold"></a>
+                                            <small class="text-light"></small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div><!--end col-->
+
+                            <div class="col-lg-6 col-6">
+                                <div class="row">
+                                    <div class="col-lg-12 col-md-12 mt-4 mt-lg-0 pt-2 pt-lg-0">
+                                        <div class="card work-container work-modern overflow-hidden rounded border-0 shadow-md">
+                                            <div class="card-body p-0">
+                                                <img src="images/it/m55.jpg" class="img-fluid" alt="work-image">
+                                                <div class="overlay-work bg-dark"></div>
+                                                <div class="content">
+                                                    <a href="javascript:void(0)" class="title text-white d-block fw-bold"></a>
+                                                    <small class="text-light"></small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div><!--end col-->
+    
+                                    <div class="col-lg-12 col-md-12 mt-4 pt-2">
+                                        <div class="card work-container work-modern overflow-hidden rounded border-0 shadow-md">
+                                            <div class="card-body p-0">
+                                                <img src="images/it/m1.png" class="img-fluid" alt="work-image">
+                                                <div class="overlay-work bg-dark"></div>
+                                                <div class="content">
+                                                    <a href="javascript:void(0)" class="title text-white d-block fw-bold"></a>
+                                                    <small class="text-light"></small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div><!--end col-->
+                                </div><!--end row-->
+                            </div><!--end col-->
+                        </div><!--end row-->
+                    </div><!--end col-->
+
+                    <div class="col-lg-6 col-md-6 mt-4 mt-lg-0 pt- pt-lg-0">
+                        <div class="ms-lg-4">
+                            <div class="section-title">
+                               
+                                <h4 class="title mb-4 mt-3">Revenue Cycle Management Services to the Expert</h4>
+                                <p align="justify" class="text-muted para-desc">We help clients who struggle with the revenue cycle process in healthcare and are searching for the best RCM billing services. Hansel Health's revenue cycle management consulting team helps with: </p>
+                                <p align="justify" class="text-muted para-desc mb-0">As a specialized revenue cycle management company, we enhance your revenue cycle process through efficient workflows, advanced technology, and best practices for the key healthcare services you provide. We have a deep understanding of the issues that lead to inaccurate billing and coding, allowing us to identify and eliminate bottlenecks in your process. Our comprehensive support covers every stage, from capturing patient information to final billing and payment.</p>
+                            </div>
+
+                            <div class="d-flex mt-4 pt-2">
+                                <i class="uil uil-bullseye h5 text-primary"></i>
+                                <div class="flex-1 ms-2">
+                                    <h5>Increased efficiency​</h5>
+                                    <p class="mb-0 text-muted">Revenue cycle management companies specialize in managing the financial aspects of healthcare and have the expertise to streamline your operations.</p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex mt-4 pt-2">
+                                <i class="uil uil-create-dashboard h5 text-primary"></i>
+                                <div class="flex-1 ms-2">
+                                    <h5>Cost savings​</h5>
+                                    <p class="mb-0 text-muted">RCM Outsourcing can help reduce overhead costs such as employee salaries and benefits, training, and technology investments. </p>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 pt-2">
+                                <a href="https://1.envato.market/4n73n" target="_blank" class="btn btn-primary m-1">Read More <i class="uil uil-angle-right-b align-middle"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div><!--end row-->
+            </div><!--end container-->
+
+            <div class="container mt-100 mt-60">
+                <div class="row justify-content-center">
+                    <div class="col-12 text-center">
+                        <div class="section-title mb-4 pb-2">
+                            <h4 class="title mb-4">Our Comprehensive Revenue Cycle Management Services</h4>
+                            <p class="text-muted para-desc mx-auto mb-0">Intelligent  <span class="text-primary fw-bold">Healthcare</span>  Revenue Cycle Management and Medical Billing Services</p>
+                        </div>
+                    </div><!--end col-->
+                </div><!--end row-->
+
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="monitor" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Patient Appointment Scheduling</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="heart" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Insurance Verification</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="eye" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Denial Management</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="bold" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Medical Coding</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="feather" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Medical Billing</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="code" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Medical Billing Charge Entry</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="user-check" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Medical Records Indexing</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="git-merge" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Payment Posting</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 mt-4 pt-2">
+                        <div class="d-flex key-feature align-items-center p-3 rounded-pill shadow">
+                            <div class="icon text-center rounded-circle me-3">
+                                <i data-feather="settings" class="fea icon-ex-md text-primary"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="title mb-0">Medical Claims Processing</h4>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-12 mt-4 pt-2 text-center">
+                        <a href="javascript:void(0)" class="btn btn-primary">See More <i class="uil uil-angle-right"></i></a>
+                    </div><!--end col-->
+                </div><!--end row-->
+            </div><!--end container-->
+        </section><!--end section-->
+        <!-- End -->
+
+        <!-- Start -->
+        <section class="section pt-0">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12">
+                        <div class="video-solution-cta position-relative" style="z-index: 1;">
+                            <div class="position-relative py-5 rounded" style="background: url('images/it/cta.jpg') top;">
+                                <div class="bg-overlay rounded bg-primary bg-gradient" style="opacity: 0.8;"></div>
+                                
+                                <div class="row">
+                                    <div class="col-lg-3 col-6 my-4">
+                                        <div class="counter-box text-center px-lg-4">
+                                            <i class="uil uil-users-alt text-white-50 h2"></i>
+                                            <h1 class="mb-0 text-white"><span class="counter-value" data-target="15">15</span>+</h1>
+                                            <h6 class="counter-head text-white-50">Happy Client</h6>
+                                        </div><!--end counter box-->
+                                    </div><!--end col-->
+                
+                                    <div class="col-lg-3 col-6 my-4">
+                                        <div class="counter-box text-center px-lg-4">
+                                            <i class="uil uil-schedule text-white-50 h2"></i>
+                                            <h1 class="mb-0 text-white"><span class="counter-value" data-target="19">19</span>+</h1>
+                                            <h6 class="counter-head text-white-50">Years Experience</h6>
+                                        </div><!--end counter box-->
+                                    </div><!--end col-->
+                
+                                    <div class="col-lg-3 col-6 my-4">
+                                        <div class="counter-box text-center px-lg-4">
+                                            <i class="uil uil-file-check-alt text-white-50 h2"></i>
+                                            <h1 class="mb-0 text-white"><span class="counter-value" data-target="18">18</span>+</h1>
+                                            <h6 class="counter-head text-white-50">Project Complete</h6>
+                                        </div><!--end counter box-->
+                                    </div><!--end col-->
+                
+                                    <div class="col-lg-3 col-6 my-4">
+                                        <div class="counter-box text-center px-lg-4">
+                                            <i class="uil uil-hard-hat text-white-50 h2"></i>
+                                            <h1 class="mb-0 text-white"><span class="counter-value" data-target="98">78</span>+</h1>
+                                            <h6 class="counter-head text-white-50">Expert Engineers</h6>
+                                        </div><!--end counter box-->
+                                    </div><!--end col-->
+                                </div><!--end row-->
+                            </div>
+
+                            
+
+                           
+                        </div>
+                    </div><!--end col-->
+                    
+                </div><!--end row -->
+                <div class="feature-posts-placeholder bg-light"></div>
+            </div><!--end container-->
+        </section><!--end section-->
+        <!-- End section -->
+        <div class="container mt-100 mt-60">
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-12">
+                    <div class="sticky-bar">
+                        <div class="section-title text-lg-start text-center mb-4 mb-lg-0 pb-2 pb-lg-0">
+                            <h4 class="title mb-4">What we do</h4>
+                            <p class="text-muted para-desc mb-0 mx-auto">Additionally, our expertise in HIPAA compliance ensures that our clients remain compliant even as the guidelines evolve.</p>
+                        </div>
+                    </div>
+                </div><!--end col-->
+
+                <div class="col-lg-8 col-12">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <div class="row">
+                                <div class="col-12 mt-4 mt-lg-0 pt-2 pt-lg-0">
+                                    <div class="card features fea-primary rounded p-4 bg-light position-relative overflow-hidden border-0">
+                                        <span class="h1 icon2 text-primary">
+                                            <i class="uil uil-meeting-board"></i>
+                                        </span>
+                                        <div class="card-body p-0 content">
+                                            <h5>Patient Registration</h5>
+                                            <p class="para text-muted mb-0">Patient registration and appointment scheduling are crucial steps in the medical billing process. Here's an overview.</p>
+                                        </div>
+                                    </div>
+                                </div><!--end col-->
+
+                                <div class="col-12 mt-4 pt-2">
+                                    <div class="card features fea-primary rounded p-4 bg-light position-relative overflow-hidden border-0">
+                                        <span class="h1 icon2 text-primary">
+                                            <i class="uil uil-schedule"></i>
+                                        </span>
+                                        <div class="card-body p-0 content">
+                                            <h5>Pre-Authorization</h5>
+                                            <p class="para text-muted mb-0">Pre-authorization, also known as prior authorization, is the process of obtaining approval from a patient's insurance company before providing medical services or treatments.</p>
+                                        </div>
+                                    </div>
+                                </div><!--end col-->
+
+                                <div class="col-12 mt-4 pt-2">
+                                    <div class="card features fea-primary rounded p-4 bg-light position-relative overflow-hidden border-0">
+                                        <span class="h1 icon2 text-primary">
+                                            <i class="uil uil-clock"></i>
+                                        </span>
+                                        <div class="card-body p-0 content">
+                                            <h5>Benefits and Eligibility</h5>
+                                            <p class="para text-muted mb-0">Crucial aspects of medical billing, ensuring that patients receive the coverage they're entitled to and that healthcare providers receive accurate reimbursement.</p>
+                                        </div>
+                                    </div>
+                                </div><!--end col-->
+                            </div><!--end row-->
+                        </div><!--end col-->
+
+                        <div class="col-md-6">
+                            <div class="row">
+                                <div class="col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                                    <div class="card features fea-primary rounded p-4 bg-light position-relative overflow-hidden border-0">
+                                        <span class="h1 icon2 text-primary">
+                                            <i class="uil uil-calender"></i>
+                                        </span>
+                                        <div class="card-body p-0 content">
+                                            <h5>Claim submission</h5>
+                                            <p class="para text-muted mb-0">Claim submission is the process of sending medical claims to insurance companies for reimbursement.</p>
+                                        </div>
+                                    </div>
+                                </div><!--end col-->
+
+                                <div class="col-12 mt-4 pt-2">
+                                    <div class="card features fea-primary rounded p-4 bg-light position-relative overflow-hidden border-0">
+                                        <span class="h1 icon2 text-primary">
+                                            <i class="uil uil-presentation-plus"></i>
+                                        </span>
+                                        <div class="card-body p-0 content">
+                                            <h5>Reports in Medical Billing</h5>
+                                            <p class="para text-muted mb-0">Provide valuable insights into billing operations, helping practices optimize revenue cycle management, identify trends, and make data-driven decisions.</p>
+                                        </div>
+                                    </div>
+                                </div><!--end col-->
+
+                                <div class="col-12 mt-4 pt-2 text-center text-md-start">
+                                    <a href="javascript:void(0)" class="btn btn-primary">See more <i data-feather="arrow-right" class="fea icon-sm"></i></a>
+                                </div><!--end col-->
+                            </div><!--end row-->
+                        </div><!--end col-->
+                    </div><!--end row-->
+                </div><!--end col-->
+            </div><!--end row-->
+        </div><!--end container-->
+
+<br><br>         <!-- Start Form -->
+         <section class="section" style="background: url('images/coworking/a1.jpg') center center;">
+            <div class="bg-overlay"></div>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-md-4">
+                        <div class="section-title me-lg-4">
+                            <h4 class="title title-dark text-light mb-4">Let’s discuss your Revenue Cycle Management– Explore Us Today !</h4>
+                            <p class="text-light para-dark para-desc mb-0">Start working with <span class="text-success fw-bold">Hansel</span> That can provide everything you need to generate your report with your free revenue health analysis.  
+
+                            </p>
+                          
+                        </div>
+                    </div><!--end col-->
+
+                    <div class="col-lg-8 col-md-6 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                        <div class="card rounded shadow border-0">
+                            <div class="card-body">
+                                <h5 class="text-center">Enquire with us  </h5>
+
+                                <form>
+                                    <div class="row mt-4">
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Your Name : <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="user" class="fea icon-sm icons"></i>
+                                                    <input name="name" id="name3" type="text" class="form-control ps-5" placeholder="Name" required="">
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+    
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Your Email : <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="mail" class="fea icon-sm icons"></i>
+                                                    <input type="email" id="email3" class="form-control ps-5" placeholder="Email" name="email" required="">
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+                                        
+    
+                                        <div class="col-md-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Your Phone no.: <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="phone" class="fea icon-sm icons"></i>
+                                                    <input name="number" id="number" type="number" class="form-control ps-5" placeholder="Phone no. :" required="">
+                                                </div>
+                                            </div> 
+                                        </div><!--end col-->
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">  Vertical : <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <class="feather feather-book fea icon-sm icons"></class>
+                                                    <select class="form-select form-control" aria-label="Default select example">
+                                                        <option selected="">Vertical</option>
+                                                        <option value="1">One</option>
+                                                        <option value="2">Two</option>
+                                                        <option value="3">Three</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Title : <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="mail" class="fea icon-sm icons"></i>
+                                                    <input type="email" id="email3" class="form-control ps-5" placeholder="Title" name="email" required="">
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Company Name : <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="home" class="fea icon-sm icons"></i>
+                                                    <input type="email" id="email3" class="form-control ps-5" placeholder="Company Name" name="email" required="">
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Website : <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="globe" class="fea icon-sm icons"></i>
+                                                    <input type="email" id="email3" class="form-control ps-5" placeholder="Website" name="email" required="">
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+                                        <div class="col-lg-12">
+                                            <div class="mb-3">
+                                                <label class="form-label">Message : <span class="text-danger">*</span></label>
+                                                <div class="form-icon position-relative">
+                                                    <i data-feather="mail" class="fea icon-sm icons"></i>
+                                                    <textarea name="comments" id="comments" rows="4" class="form-control ps-5" placeholder="Your Message :"></textarea>
+                                                </div>
+                                            </div>
+                                        </div><!--end col-->
+    
+                                        <div class="col-lg-12 mb-0">
+                                            <div class="d-grid">
+                                                <button class="btn btn-primary">Send Now</button>
+                                            </div>
+                                        </div><!--end col-->
+                                    </div><!--end row-->
+                                </form><!--end form-->
+                            </div>
+                        </div>                             
+                    </div><!--end col-->
+                </div><!--end row-->
+            </div><!--end container-->
+            
+        </section><!--end section-->
+        <!-- Start -->
+        <section class="section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 text-center">
+                        <div class="section-title mb-4 pb-2">
+                            <h4 class="title mb-4">Our Motives</h4>
+                            <p class="text-muted para-desc mx-auto mb-0">Start working with <span class="text-primary fw-bold">Hansel</span> that can provide everything you need to generate awareness, drive traffic, connect.</p>
+                        </div>
+                    </div><!--end col-->
+                </div><!--end row-->
+
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                        <div class="card border-0 text-center features feature-clean course-feature p-4 overflow-hidden shadow">
+                            <div class="icons text-primary text-center mx-auto">
+                                <i class="uil uil-file d-block rounded h3 mb-0"></i>
+                            </div>
+                            <div class="card-body p-0 mt-4">                                            
+                                <a href="javascript:void(0)" class="title h5 text-dark">   Innovation</a>
+                                <p class="text-muted mt-2">Hansel leads the industry in building tightly integrated, secure, reliable, and scalable healthcare technology platforms that transform financial performance. We empower our clients with innovative solutions for revenue cycle management, laboratory information systems, healthcare informatics, pharmacy clinical enablement and patient engagement, and medical billing outsourcing. </p>
+                                <a href="javascript:void(0)" class="text-primary read-more">Read More <i class="uil uil-angle-right-b"></i></a>
+                                <i class="uil uil-file text-primary full-img"></i>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                        <div class="card border-0 text-center features feature-clean course-feature p-4 overflow-hidden shadow">
+                            <div class="icons text-primary text-center mx-auto">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-pen-tool fea"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                            </div>
+                            <br>
+                            <div class="card-body p-0 mt-4">                                            
+                                <a href="javascript:void(0)" class="title h5 text-dark"> Expertise</a>
+                                <p class="text-muted mt-2">We bring business, operational, and clinical value across a spectrum of applications and use cases with decades of experience in healthcare financial management, technology, and informatics. We understand this industry, and our expertise helps inform the development our innovative solutions and services. Our knowledge and insights are part of the reason we’re a trusted partner.</p>
+                                <a href="javascript:void(0)" class="text-primary read-more">Read More <i class="uil uil-angle-right-b"></i></a>
+                                <br>
+                                <i class="uil uil-file text-primary full-img"></i>
+                                <br>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
+                        <div class="card border-0 text-center features feature-clean course-feature p-4 overflow-hidden shadow">
+                            <div class="icons text-primary text-center mx-auto">
+                                <i class="uil uil-envelope-lock d-block rounded h3 mb-0"></i>
+                            </div>
+                            <div class="card-body p-0 mt-4">                                            
+                                <a href="javascript:void(0)" class="title h5 text-dark">Advocacy</a>
+                                <p class="text-muted mt-2">Hansel actively engages across the healthcare ecosystem, including regulators, lawmakers, industry associations, and payors, to enable better healthcare. We take advocacy seriously.
+<br><br>
+                                    By helping healthcare providers achieve financial strength, we empower them to do more good for more people. </p>
+                                <a href="javascript:void(0)" class="text-primary read-more">Read More <i class="uil uil-angle-right-b"></i></a>
+                                <i class="uil uil-file text-primary full-img"></i>
+                            </div>
+                        </div>
+                    </div><!--end col-->
+                </div><!--end row-->
+            </div><!--end container-->
+        </section><!--end section-->
+        <!-- End -->
+        
+        
+        <!-- Footer Start -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-12 mb-0 mb-md-4 pb-0 pb-md-2">
+                        <a href="#" class="logo-footer">
+                            <img src="images/logo1.png" height="38" alt="">
+                        </a>
+                        <p class="mt-4">One company stands as a beacon of excellence in the ever-evolving landscape of technology and innovation - Hansel Technologies.</p>
+                        <ul class="list-unstyled social-icon foot-social-icon mb-0 mt-4">
+                            <li class="list-inline-item"><a href="javascript:void(0)" class="rounded"><i data-feather="facebook" class="fea icon-sm fea-social"></i></a></li>
+                            <li class="list-inline-item"><a href="javascript:void(0)" class="rounded"><i data-feather="instagram" class="fea icon-sm fea-social"></i></a></li>
+                            <li class="list-inline-item"><a href="javascript:void(0)" class="rounded"><i data-feather="twitter" class="fea icon-sm fea-social"></i></a></li>
+                            <li class="list-inline-item"><a href="javascript:void(0)" class="rounded"><i data-feather="linkedin" class="fea icon-sm fea-social"></i></a></li>
+                        </ul><!--end icon-->
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-3 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                        <h5 class="text-light footer-head">Services</h5>
+                        <ul class="list-unstyled footer-list mt-4">
+                            <li><a href="page-aboutus.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Patient Appointment Scheduling</a></li>
+                            <li><a href="page-services.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Insurance Verification</a></li>
+                            <li><a href="page-team.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Medical Coding</a></li>
+                            <li><a href="page-pricing.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Medical Billing</a></li>
+                            <li><a href="portfolio-modern-three.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Medical Billing Charge Entry</a></li>
+                            <li><a href="page-jobs.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Medical Records Indexing</a></li>
+                            <li><a href="page-blog-grid.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Payment Posting</a></li>
+                            <li><a href="auth-cover-login.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Medical Claims Processing</a></li>
+                            <li><a href="auth-cover-login.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Denial Management</a></li>
+                            <li><a href="auth-cover-login.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Medical Credentialing</a></li>
+                        </ul>
+                    </div><!--end col-->
+                    
+                    <div class="col-lg-3 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                        <h5 class="text-light footer-head">Industries</h5>
+                        <ul class="list-unstyled footer-list mt-4">
+                            <li><a href="page-terms.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> RCM</a></li>
+                            <li><a href="page-privacy.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Software Development</a></li>
+                            <li><a href="documentation.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Web Development</a></li>
+                            <li><a href="changelog.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Medical Insurance</a></li>
+                            <li><a href="changelog.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Healthcare</a></li>
+                            <li><a href="components.html" class="text-foot"><i class="uil uil-angle-right-b me-1"></i> Real Estate</a></li>
+                        </ul>
+                    </div><!--end col-->
+
+                    <div class="col-lg-3 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                        <h5 class="text-light footer-head">Newsletter</h5>
+                        <p class="mt-4">Sign up and receive the latest tips via email.</p>
+                        <form>
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="foot-subscribe mb-3">
+                                        <label class="form-label">Write your email <span class="text-danger">*</span></label>
+                                        <div class="form-icon position-relative">
+                                            <i data-feather="mail" class="fea icon-sm icons"></i>
+                                            <input type="email" name="email" id="emailsubscribe" class="form-control ps-5 rounded" placeholder="Your email : " required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                    <div class="d-grid">
+                                        <input type="submit" id="submitsubscribe" name="send" class="btn btn-soft-primary" value="Subscribe">
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div><!--end col-->
+                </div><!--end row-->
+            </div><!--end container-->
+        </footer><!--end footer-->
+        <footer class="footer footer-bar">
+            <div class="container text-center">
+                <div class="row align-items-center">
+                    <div class="col-sm-6">
+                        <div class="text-sm-start">
+                            <p class="mb-0">© <script>document.write(new Date().getFullYear())</script> HAVILAH. Design with by <a href="https://hanseltechventures.com/" target="_blank" class="text-reset">HAVILAH HANSEL TECH VENTURES</a>.</p>
+                        </div>
+                    </div><!--end col-->
+
+                    
+                </div><!--end row-->
+            </div><!--end container-->
+        </footer><!--end footer-->
+        <!-- Footer End -->
+
+        <!-- Back to top -->
+        <a href="#" onclick="topFunction()" id="back-to-top" class="btn btn-icon btn-primary back-to-top"><i data-feather="arrow-up" class="icons"></i></a>
+        <!-- Back to top -->
+
+        
+
+        <!-- javascript -->
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <!-- SLIDER -->
+        <script src="js/tiny-slider.js "></script>
+        <!-- tobii js -->
+        <script src="js/tobii.min.js "></script>
+        <!-- Icons -->
+        <script src="js/feather.min.js"></script>
+        <!-- Main Js -->
+        <script src="js/plugins.init.js"></script><!--Note: All init js like tiny slider, counter, countdown, maintenance, lightbox, gallery, swiper slider, aos animation etc.-->
+        <script src="js/app.js"></script><!--Note: All important javascript like page loader, menu, sticky menu, menu-toggler, one page menu etc. -->
+    </body>
+</html>
